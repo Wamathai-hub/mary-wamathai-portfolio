@@ -28,5 +28,5 @@ export const PROJECTS = [
   { id: 'portfolio', title: 'Personal Portfolio Website', category: 'Personal Branding and Web Development', status: 'In Development',
     description: 'My personal professional portfolio website designed to showcase my background, technical abilities, projects, interests and professional identity.',
     features: ['Professional introduction', 'About Me', 'Featured projects', 'Technical skills', 'Contact section', 'GitHub and LinkedIn integration', 'Responsive design'],
-    tech: ['React', 'JavaScript', 'HTML', 'CSS'], image: null, github: null, live: null },
+    tech: ['React', 'JavaScript', 'HTML', 'CSS'], image: null, github: 'https://github.com/Wamathai-hub/mary-wamathai-portfolio', live: null },
 ]
